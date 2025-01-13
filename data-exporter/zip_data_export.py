@@ -6,6 +6,8 @@ import boto3
 import requests
 import sentry_sdk
 
+import utils.transport
+import utils.session
 sentry_sdk.init(
     dsn="https://29117c3e2c6f4528996c48aa73f83ed8@o1244295.ingest.us.sentry.io/4508291951362048",
     traces_sample_rate=0.0,
